@@ -36,7 +36,7 @@ Forum link changed to Telegram group dedicated to board EBAZ4205
 ## Reference designs
 - [EBAZ4205 Base Reference Design](Documents/Base%20Reference%20Design/)
 - [EBAZ4205 XDC Constraints](Documents/XDC%20Constraints/)
-- [EBAZ4205 Petalinux 2020.1 BSP] TBU
+- [EBAZ4205 Petalinux 2022.2 BSP](https://github.com/botnursery/petalinux-wsl-app)
 
 ## Mechanical drawings
 - [EBAZ4205 3D Model] TBU
