@@ -2,8 +2,64 @@
 
 <!-- Physical pin location and I/O standards for component interfaces described in board.xml -->
 <part_info part_name="xc7z010clg400-1">
-	<pins>
-		<pin index="0" name ="leds_2bits_tri_o_0" iostandard="LVCMOS33" loc="W14"/>
-		<pin index="1" name ="leds_2bits_tri_o_1" iostandard="LVCMOS33" loc="W13"/>
-	</pins>
+  <pins>
+    <pin index="0" name="leds_2bits_tri_o_0" iostandard="LVCMOS33" loc="W14" />
+    <pin index="1" name="leds_2bits_tri_o_1" iostandard="LVCMOS33" loc="W13" />
+    <pin index="2" name="enet0_mii_RX_CLK_0" loc="U14" iostandard="LVCMOS33" />
+    <pin index="3" name="enet0_mii_TX_CLK_0" loc="U15" iostandard="LVCMOS33" />
+    <pin index="4" name="enet0_mii_RX_DV_0" loc="W16" iostandard="LVCMOS33" />
+    <pin index="5" name="enet0_mii_TX_EN_0" loc="W19" iostandard="LVCMOS33" />
+    <pin index="6" name="enet0_mii_RXD_0" loc="Y16" iostandard="LVCMOS33" />
+    <pin index="7" name="enet0_mii_RXD_1" loc="V16" iostandard="LVCMOS33" />
+    <pin index="8" name="enet0_mii_RXD_2" loc="V17" iostandard="LVCMOS33" />
+    <pin index="9" name="enet0_mii_RXD_3" loc="Y17" iostandard="LVCMOS33" />
+    <pin index="10" name="enet0_mii_TXD_0" loc="W18" iostandard="LVCMOS33" />
+    <pin index="11" name="enet0_mii_TXD_1" loc="Y18" iostandard="LVCMOS33" />
+    <pin index="12" name="enet0_mii_TXD_2" loc="V18" iostandard="LVCMOS33" />
+    <pin index="13" name="enet0_mii_TXD_3" loc="Y19" iostandard="LVCMOS33" />
+    <pin index="14" name="enet0_mdio_mdc_0" loc="W15" iostandard="LVCMOS33" />
+    <pin index="15" name="enet0_mdio_mdio_0" loc="Y14" iostandard="LVCMOS33" />
+    <pin index="16" name="data1_io_0" loc="A20" iostandard="LVCMOS33" />
+    <pin index="17" name="data1_io_1" loc="H16" iostandard="LVCMOS33" />
+    <pin index="18" name="data1_io_2" loc="B19" iostandard="LVCMOS33" />
+    <pin index="19" name="data1_io_3" loc="B20" iostandard="LVCMOS33" />
+    <pin index="20" name="data1_io_4" loc="C20" iostandard="LVCMOS33" />
+    <pin index="21" name="data1_io_5" loc="H17" iostandard="LVCMOS33" />
+    <pin index="22" name="data1_io_6" loc="D20" iostandard="LVCMOS33" />
+    <pin index="23" name="data1_io_7" loc="D18" iostandard="LVCMOS33" />
+    <pin index="24" name="data1_io_8" loc="H18" iostandard="LVCMOS33" />
+    <pin index="25" name="data1_io_9" loc="D19" iostandard="LVCMOS33" />
+    <pin index="26" name="data1_io_10" loc="F20" iostandard="LVCMOS33" />
+    <pin index="27" name="data1_io_11" loc="E19" iostandard="LVCMOS33" />
+    <pin index="28" name="data1_io_12" loc="F19" iostandard="LVCMOS33" />
+    <pin index="29" name="data1_io_13" loc="K17" iostandard="LVCMOS33" />
+    <pin index="30" name="data2_io_0" loc="G20" iostandard="LVCMOS33" />
+    <pin index="31" name="data2_io_1" loc="J18" iostandard="LVCMOS33" />
+    <pin index="32" name="data2_io_2" loc="G19" iostandard="LVCMOS33" />
+    <pin index="33" name="data2_io_3" loc="H20" iostandard="LVCMOS33" />
+    <pin index="34" name="data2_io_4" loc="J19" iostandard="LVCMOS33" />
+    <pin index="35" name="data2_io_5" loc="K18" iostandard="LVCMOS33" />
+    <pin index="36" name="data2_io_6" loc="K19" iostandard="LVCMOS33" />
+    <pin index="37" name="data2_io_7" loc="J20" iostandard="LVCMOS33" />
+    <pin index="38" name="data2_io_8" loc="L16" iostandard="LVCMOS33" />
+    <pin index="39" name="data2_io_9" loc="L19" iostandard="LVCMOS33" />
+    <pin index="40" name="data2_io_10" loc="M18" iostandard="LVCMOS33" />
+    <pin index="41" name="data2_io_11" loc="L20" iostandard="LVCMOS33" />
+    <pin index="42" name="data2_io_12" loc="M20" iostandard="LVCMOS33" />
+    <pin index="43" name="data2_io_13" loc="L17" iostandard="LVCMOS33" />
+    <pin index="44" name="data3_io_0" loc="M19" iostandard="LVCMOS33" />
+    <pin index="45" name="data3_io_1" loc="N20" iostandard="LVCMOS33" />
+    <pin index="46" name="data3_io_2" loc="P18" iostandard="LVCMOS33" />
+    <pin index="47" name="data3_io_3" loc="M17" iostandard="LVCMOS33" />
+    <pin index="48" name="data3_io_4" loc="N17" iostandard="LVCMOS33" />
+    <pin index="49" name="data3_io_5" loc="P20" iostandard="LVCMOS33" />
+    <pin index="50" name="data3_io_6" loc="R18" iostandard="LVCMOS33" />
+    <pin index="51" name="data3_io_7" loc="R19" iostandard="LVCMOS33" />
+    <pin index="52" name="data3_io_8" loc="P19" iostandard="LVCMOS33" />
+    <pin index="53" name="data3_io_9" loc="T20" iostandard="LVCMOS33" />
+    <pin index="54" name="data3_io_10" loc="U20" iostandard="LVCMOS33" />
+    <pin index="55" name="data3_io_11" loc="T19" iostandard="LVCMOS33" />
+    <pin index="56" name="data3_io_12" loc="V20" iostandard="LVCMOS33" />
+    <pin index="57" name="data3_io_13" loc="U19" iostandard="LVCMOS33" />
+  </pins>
 </part_info>
