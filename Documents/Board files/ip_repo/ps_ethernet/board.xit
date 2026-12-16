@@ -1,0 +1,16 @@
+# Ask Vivado for physical assignments from the selected board only.
+package require xilinx::board 1.0
+namespace import ::xilinx::board::*
+set output [add_ipfile -usedIn {synthesis implementation board} -force [current_inst]_board.xdc]
+set data [get_property PARAM_VALUE.MII_BOARD_INTERFACE]
+set mgmt [get_property PARAM_VALUE.MDIO_BOARD_INTERFACE]
+if {$data ne "Custom"} {
+    foreach signal {TX_CLK RX_CLK TXD RXD TX_EN RX_DV} {
+        board_add_port_constraints $output $data $signal phy_[string tolower $signal]
+    }
+}
+if {$mgmt ne "Custom"} {
+    board_add_port_constraints $output $mgmt MDC phy_mdc
+    board_add_tri_state_port_constraints $output $mgmt MDIO_I phy_mdio_i MDIO_O phy_mdio_o MDIO_T phy_mdio_t 1
+}
+close_ipfile $output
