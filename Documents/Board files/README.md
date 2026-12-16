@@ -10,3 +10,6 @@ The board files are also needed in `<Vivado_version>/Vivado/data/xhub/boards/Xil
 # Installing Ethernet IP
 
 Add the `./Documents/Board files/ip_repo` folder to Vivado's IP catalog in Project Manager >> Settings >> IP >> Repository.
+
+
+![vivado_diagram.png](vivado_diagram.png)
